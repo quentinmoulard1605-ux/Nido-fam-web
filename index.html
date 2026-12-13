@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F2F5F1">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Nido Fam">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>Nido Fam</title>
+<style>#splash{z-index:99999;color:#fff;background:#1d6b57;flex-direction:column;justify-content:center;align-items:center;gap:14px;font-family:Nunito,system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Noto Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif;transition:opacity .45s;display:flex;position:fixed;top:0;bottom:0;left:0;right:0;overflow:hidden}#splash.out{opacity:0;pointer-events:none}#splash svg.w{width:100%;height:55%;position:absolute;bottom:0;left:0;right:0}#splash .lg{border-radius:24px;width:104px;height:104px;line-height:0;animation:1.6s ease-in-out infinite spl;display:block;position:relative;box-shadow:0 10px 30px #00000038}#splash .wm{letter-spacing:-.01em;font-size:38px;font-weight:800;position:relative}#splash .tg{opacity:.8;font-size:15px;position:relative}@keyframes spl{0%,to{transform:scale(1)}50%{transform:scale(1.06)}}@media (prefers-reduced-motion:reduce){#splash .lg{animation:none}}</style>
+  <script type="module" crossorigin src="./assets/index-BKBW3YaS.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B3xo0vDx.css">
+</head>
+<body>
+<div id="splash" aria-hidden="true"><svg class="w" viewBox="0 0 400 220" preserveAspectRatio="none"><path d="M0 80 C80 40 170 130 260 80 S370 50 400 70 V220 H0Z" fill="rgba(255,255,255,.07)"/><path d="M0 130 C90 100 180 170 280 130 S360 115 400 128 V220 H0Z" fill="rgba(255,255,255,.09)"/></svg>
+<div class="lg"><svg width="104" height="104" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="116" fill="#F2F5F1"/><g transform="translate(256 256) scale(1.2) translate(-256 -256)"><defs><clipPath id="spa"><rect x="186" y="184" width="56" height="52"/></clipPath><clipPath id="spb"><rect x="270" y="184" width="56" height="52"/></clipPath></defs><g fill="none" stroke-width="28"><circle cx="172" cy="256" r="62" stroke="#4F7360"/><circle cx="256" cy="256" r="62" stroke="#9DB8A5"/><circle cx="340" cy="256" r="62" stroke="#F0C9A6"/><circle cx="172" cy="256" r="62" stroke="#4F7360" clip-path="url(#spa)"/><circle cx="256" cy="256" r="62" stroke="#9DB8A5" clip-path="url(#spb)"/></g></g></svg></div>
+<div class="wm">Nido Fam</div><div class="tg">Votre nid, bien organisé</div></div>
+<main>
+  <div class="top"><button id="back" class="ibtn" type="button" aria-label="Retour" style="visibility:hidden"></button><h1 id="ttl"></h1><button id="gear" class="ibtn" type="button" aria-label="Paramètres"></button></div>
+  <div id="alert"></div>
+  <div id="view"></div>
+</main>
+<nav><div id="nav"></div></nav>
+<div id="toast" role="status"></div>
+</body>
+</html>
